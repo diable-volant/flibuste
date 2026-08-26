@@ -43,7 +43,7 @@ article {
   -webkit-flex: 3;
   -ms-flex: 3;
   flex: 3;
-  background-color: #D9EAD3;
+  background-color: #EAEAEA;
   padding: 18px;
   font-family: Georgia, Garamond, serif;
 }
@@ -93,3 +93,5 @@ a.foot:visited {color:#1e90ff; text-decoration: none}
 a.foot:hover {color:#c2e4f1; text-decoration: underline}
 
 .github {font-size: 75%}
+
+.tempus {background-color: #242424; padding:0px 10px 10px 2px}
